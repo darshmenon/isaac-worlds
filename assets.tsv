@@ -1,0 +1,35 @@
+kind	name	path_under_Isaac_4_5_root
+world	Simple Room	Environments/Simple_Room/simple_room.usd
+world	Simple Warehouse	Environments/Simple_Warehouse/warehouse.usd
+world	Full warehouse	Environments/Simple_Warehouse/full_warehouse.usd
+world	Warehouse with shelves	Environments/Simple_Warehouse/warehouse_multiple_shelves.usd
+world	Warehouse with forklifts	Environments/Simple_Warehouse/warehouse_with_forklifts.usd
+world	Office	Environments/Office/office.usd
+world	Hospital	Environments/Hospital/hospital.usd
+world	Rivermark (outdoor)	Environments/Outdoor/Rivermark/rivermark.usd
+world	Grid floor	Environments/Grid/default_environment.usd
+world	Grid room (black)	Environments/Grid/gridroom_black.usd
+world	Grid room (curved)	Environments/Grid/gridroom_curved.usd
+robot	Unitree Go2	Robots/Unitree/Go2/go2.usd
+robot	Unitree A1	Robots/Unitree/A1/a1.usd
+robot	Unitree G1	Robots/Unitree/G1/g1.usd
+robot	Unitree H1	Robots/Unitree/H1/h1.usd
+robot	Boston Dynamics Spot	Robots/BostonDynamics/spot/spot.usd
+robot	Franka	Robots/Franka/franka.usd
+robot	Kinova Gen3	Robots/Kinova/Gen3/gen3n7_instanceable.usd
+robot	Techman TM12	Robots/Techman/TM12/tm12.usd
+robot	Fanuc CRX-10iA	Robots/Fanuc/CRX10IAL/crx10ial.usd
+robot	Festo cobot	Robots/Festo/FestoCobot/festo_cobot.usd
+robot	Flexiv Rizon 4	Robots/Flexiv/Rizon4/flexiv_rizon4.usd
+robot	Clearpath Jackal	Robots/Clearpath/Jackal/jackal.usd
+robot	Clearpath Dingo	Robots/Clearpath/Dingo/dingo.usd
+robot	Clearpath Ridgeback with UR5	Robots/Clearpath/RidgebackUr/ridgeback_ur5.usd
+robot	iRobot Create 3	Robots/iRobot/create_3.usd
+robot	TurtleBot3 Burger	Robots/Turtlebot/turtlebot3_burger.usd
+robot	Crazyflie	Robots/Crazyflie/cf2x.usd
+robot	Allegro hand	Robots/AllegroHand/allegro_hand.usd
+robot	Shadow hand	Robots/ShadowHand/shadow_hand.usd
+robot	Robotiq 2F-85	Robots/Robotiq/2F-85/Robotiq_2F_85_flattened.usd
+robot	Robotiq Hand-E	Robots/Robotiq/Hand-E/Robotiq_Hand_E_base.usd
+robot	Robotiq 2F-140	Robots/Robotiq/2F-140/Robotiq_2F_140_base.usd
+robot	Jetbot	Robots/Jetbot/jetbot.usd
