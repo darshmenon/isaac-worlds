@@ -8,6 +8,16 @@ A catalogue of the worlds and robots on NVIDIA's Isaac Sim 4.5 asset server that
 - Not every entry has been rendered or checked visually. Some robot files only load completely from the server, because local copies of many of them are small stubs without meshes.
 - The server also has more worlds (Digital Twin Warehouse, Modular Warehouse, Jetracer, Terrains) and about 50 robot folders (ANYbotics, Agility, 1X, Fourier, Sanctuary AI, Kuka, Kawasaki, Denso, Rethink, Yaskawa, Carter, Kaya, forklift and more) that are not listed here yet.
 
+## Requirements and setup
+
+- Python 3.8 or newer and an internet connection. `check_assets.py` uses only the standard library, nothing to install.
+- To use the worlds and robots in a scene you need Isaac Sim 4.5 (pip) and an NVIDIA RTX GPU, as described in the other Isaac repos (`pip install "isaacsim[all,extscache]==4.5.0" --extra-index-url https://pypi.nvidia.com`, then `export OMNI_KIT_ACCEPT_EULA=YES`).
+
+```bash
+git clone https://github.com/darshmenon/isaac-worlds.git && cd isaac-worlds
+python3 check_assets.py        # every line should start with OK
+```
+
 ## Use
 
 ```python
@@ -23,7 +33,7 @@ python check_assets.py        # every line should start with OK
 
 ## Notes from using them
 
-- Simple Room is small: wide shots put the camera behind a wall. Use a warehouse for groups of robots and for navigation.
+- Simple Room is small: large scenes do not fit. Use a warehouse for groups of robots and for navigation.
 - The robot bounding box is infinite until the payloads finish loading, so wait for a finite box before placing or aiming anything.
 - Floors in some worlds (for example Rivermark) may not sit at z = 0.
 
